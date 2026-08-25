@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/produtos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "nome": "Pao de carne",
+      "preco": 8.50,
+      "estoque": true
+    }
+order: 1000

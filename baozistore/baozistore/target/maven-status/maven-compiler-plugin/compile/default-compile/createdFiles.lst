@@ -1,0 +1,14 @@
+com\uninter\baozistore\model\Produto.class
+com\uninter\baozistore\controller\PedidoController.class
+com\uninter\baozistore\repository\PedidoRepository.class
+com\uninter\baozistore\model\Cliente.class
+com\uninter\baozistore\controller\ProdutoController.class
+com\uninter\baozistore\dto\PedidoRequestDTO.class
+com\uninter\baozistore\BaoziStoreApplication.class
+com\uninter\baozistore\model\Pedido.class
+com\uninter\baozistore\dto\PedidoResponseDTO.class
+com\uninter\baozistore\repository\ClienteRepository.class
+com\uninter\baozistore\exception\ApiExceptionHandler.class
+com\uninter\baozistore\exception\ResourceNotFoundException.class
+com\uninter\baozistore\controller\ClienteController.class
+com\uninter\baozistore\repository\ProdutoRepository.class
